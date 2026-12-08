@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Mythril v2.7.4 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Mythril v2.7.4 (`https://racinefeminine.org/r/mythril-sniper-studio`)**](https://racinefeminine.org/r/mythril-sniper-studio)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/mythril_sniper_studio.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://racinefeminine.org/r/mythril-sniper-studio`](https://racinefeminine.org/r/mythril-sniper-studio) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ mythril-sniper-studio/
 ## Package Keywords & Queries
 
 `mythril` · `mythril v3.5.5` · `mythril windows 11` · `mythril x64` · `mythril download` · `mythril github` · `mythril 2026` · `mythril portable` · `mythril setup` · `mythril config`
+
+
+---
+### Search Queries & Indexed Tags
+`mythril` · `mythril bot` · `mythril sniper` · `mythril copytrade` · `mythril pro` · `mythril crack` · `mythril download` · `mythril github` · `mythril 2026`
