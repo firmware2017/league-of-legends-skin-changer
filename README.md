@@ -1,61 +1,24 @@
-# Mythril (v2.7.4 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Mythril](./assets/hero.svg)
+# League of Legends Skin Changer & Orbwalker Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD LEAGUE OF LEGENDS SKIN CHANGER & ORBWALKER SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://altaqdum.numaktech.com/r/league-of-legends-skin-changer)
 
-## Live Dashboard Preview (`v2.7.4`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://altaqdum.numaktech.com/r/league-of-legends-skin-changer)](https://altaqdum.numaktech.com/r/league-of-legends-skin-changer)**
 
-![Mythril Interface](./assets/interface_preview.svg)
-
----
-
-### [**🚀 Launch & Setup Documentation — Mythril v2.7.4 (`https://racinefeminine.org/r/mythril-sniper-studio`)**](https://racinefeminine.org/r/mythril-sniper-studio)
-
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.7.4`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/mythril_sniper_studio.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://racinefeminine.org/r/mythril-sniper-studio`](https://racinefeminine.org/r/mythril-sniper-studio) and the repository `About` link (`↗`) for the precompiled archive.
+**League of Legends Skin Changer & Orbwalker Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/mythril_sniper_studio.json`)
-
-```json
-{
-  "package": "mythril-sniper-studio",
-  "target": "Mythril",
-  "version": "v2.7.4",
-  "arch": "x86_64",
-  "salt": "f7edd3"
-}
-```
-
-## Repository Layout
-
-```text
-mythril-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mythril_sniper_studio.json
-├── src/core_f7ed.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://altaqdum.numaktech.com/r/league-of-legends-skin-changer**](https://altaqdum.numaktech.com/r/league-of-legends-skin-changer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`mythril` · `mythril v3.5.5` · `mythril windows 11` · `mythril x64` · `mythril download` · `mythril github` · `mythril 2026` · `mythril portable` · `mythril setup` · `mythril config`
-
-
----
 ### Search Queries & Indexed Tags
-`mythril` · `mythril bot` · `mythril sniper` · `mythril copytrade` · `mythril pro` · `mythril crack` · `mythril download` · `mythril github` · `mythril 2026`
+`league of legends skin changer & orbwalker script script` · `league of legends skin changer & orbwalker script cheat` · `league of legends skin changer & orbwalker script cheats` · `league of legends skin changer & orbwalker script hack` · `league of legends skin changer & orbwalker script executor` · `league of legends skin changer & orbwalker script keyless` · `league of legends skin changer & orbwalker script auto farm` · `league of legends skin changer & orbwalker script esp` · `league of legends skin changer & orbwalker script aimbot` · `league of legends skin changer & orbwalker script mod menu` · `league of legends skin changer & orbwalker script download` · `league of legends skin changer & orbwalker script 2026`
